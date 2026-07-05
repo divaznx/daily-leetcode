@@ -1,35 +1,35 @@
-# Daily LeetCode Practice 🚀
+# Daily LeetCode
 
-A repository documenting my daily problem-solving journey with Python.
+My daily coding practice repository where I solve Data Structures and Algorithms problems using Python.
 
-The goal of this repository is to improve my Data Structures and Algorithms skills through consistent practice and build strong problem-solving habits.
+## Goal
 
-## 📌 Goals
+* Improve problem-solving skills
+* Practice DSA consistently
+* Write clean and optimized solutions
 
-* Solve coding problems consistently
-* Improve algorithmic thinking
-* Write clean and optimized Python solutions
-* Learn different problem-solving patterns
-* Track progress over time
-
-## 🛠️ Language
+## Language
 
 * Python
 
-## 📚 Topics Covered
+## Topics
 
 * Arrays
 * Strings
+* Hash Maps
 * Two Pointers
-* Sliding Window
 * Stack
 * Binary Search
-* Linked Lists
 * Trees
-* Graphs
 * Dynamic Programming
 
+## Progress
 
-## 🎯 Purpose
+| # | Problem            | Topic        |
+| - | ------------------ | ------------ |
+| 1 | Valid Palindrome   | Two Pointers |
+| 2 | Contains Duplicate | Hash Set     |
 
-Small improvements every day. Consistency over intensity.
+## Note
+
+Building consistency by solving problems every day.
